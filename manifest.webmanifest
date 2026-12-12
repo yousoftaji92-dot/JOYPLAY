@@ -1,0 +1,12 @@
+{
+  "name": "JOYPLAY - بازی کن، امتیاز بگیر",
+  "short_name": "JOYPLAY",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090b16",
+  "theme_color": "#090b16",
+  "description": "بازی‌های سرگرم‌کننده، امتیاز و جایزه"
+}
